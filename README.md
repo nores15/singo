@@ -1,0 +1,2 @@
+# singo
+generovanie
